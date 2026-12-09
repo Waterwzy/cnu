@@ -1,0 +1,7 @@
+{
+  "name": "cnu", // 必须与后续在 Cloudflare 创建的项目名一致
+  "compatibility_date": "2026-12-09", // 使用一个较新的日期
+  "assets": {
+    "directory": "." // "." 表示静态文件就在仓库根目录
+  }
+}
